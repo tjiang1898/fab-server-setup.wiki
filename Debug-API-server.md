@@ -4,7 +4,9 @@
 $ docker ps | grep api
 ```
 2. Remove the running API server docker container
+```
 $ docker rm -f DOCKER_ID
+```
 3. Run docker with a dummy entry point 
 ```
 $ docker run -itd --name config_api_1 --entrypoint sleep --net host --env-file  /etc/contrail/common_config.env opencontrailnightly/contrail-controller-config-api:master-20180206200124-centos7-ocata-job 1000000
