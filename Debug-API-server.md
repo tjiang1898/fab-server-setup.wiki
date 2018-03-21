@@ -21,7 +21,7 @@ $ sh entrypoint.sh
 ```
 6) Run the VNC server in foreground
 ```
-$ /usr/bin/python /usr/bin/contrail-api --conf_file /etc/contrail/contrail-api.conf --conf_file /etc/contrail/contrail-keystone-auth.co --worker_id 0
+$ /usr/bin/python /usr/bin/contrail-api --conf_file /etc/contrail/contrail-api.conf --conf_file /etc/contrail/contrail-keystone-auth.conf --worker_id 0
 ```
 
 After this you can make changes to the file on docker,set debug points, stop and relaunch the vnc server process
